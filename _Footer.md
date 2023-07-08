@@ -1,1 +1,1 @@
-test footer
+**All intellectual and material rights of this framework belong to Tiva team**
