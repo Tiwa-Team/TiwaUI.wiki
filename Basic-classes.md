@@ -2,7 +2,7 @@
 
 In this section, we introduce you to h colors in the framework.
 
-First, let's say that the main colors of this framework that are used in the components and... are:
+ The main colors of this framework that are used in components and... are:
 
 #### Colors Utility
 - primary : #326dee
