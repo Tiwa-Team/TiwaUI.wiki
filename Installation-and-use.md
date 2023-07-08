@@ -20,5 +20,5 @@ Move it into your css folder and link it to use in html codes:
 </body>
 </html>
 ```
-
+To use, just use the names of the classes that you will be told in the following wiki in your html tag class.
 Good luck!
