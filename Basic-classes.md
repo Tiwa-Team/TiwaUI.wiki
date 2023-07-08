@@ -34,6 +34,7 @@ In this section, we introduce you to h colors in the framework.
 
 # Text
 
+#### Text Color
 Now that you are familiar with the predefined colors of the framework, let's go to the subject of texts
 You definitely deal with texts a lot during your projects.
 For this reason, we have provided classes for you to give your texts the styles you want.
@@ -61,6 +62,7 @@ Examples:
     <span class="txt-color-red">red text</span>|
     <span class="txt-color-white">white text</span>|
 
+#### Light and dark surface of the text
 But wait, that's not the whole story!!
 We have definitely thought that you need a variety of colors, so we divided each color into two categories, dark and light, and placed 10 modes of the same color in each category.
 
@@ -91,6 +93,7 @@ Example:
 > **Note:** In the nameColor section, write the name of the color you want (the selected color must be in the color palette that we introduced earlier).
 
 
+#### Background Color
 
 Another class we provide you with is the bg-color-ColorName class, which changes the background color of your text.
 You can also use it for divs and...
