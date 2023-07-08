@@ -31,3 +31,33 @@ In this section, we introduce you to h colors in the framework.
    - "gray" : #808080
    - "green" : #19e635
    - "orange" : #ffa600
+
+# Text
+
+Now that you are familiar with the predefined colors of the framework, let's go to the subject of texts
+You definitely deal with texts a lot during your projects.
+For this reason, we have provided classes for you to give your texts the styles you want.
+For example, you can use the ‍‍‍‍‍```txt-color-nameColor``` class to change the color of your text
+use‍
+In the nameColor section, write the name of the color you want (the selected color must be in the color palette that we introduced earlier).
+
+Examples:
+
+‍‍‍```
+    <span class="txt-color-black">black text</span>|
+    <span class="txt-color-yellow">yellow text</span>|
+    <span class="txt-color-primary">primary text</span>|
+    <span class="txt-color-green">green text</span>| 
+    <span class="txt-color-dark">dark text</span>|
+    <span class="txt-color-secondary">secondary text</span>|
+    <span class="txt-color-success">success text</span>|
+    <span class="txt-color-light">light text</span>|
+    <span class="txt-color-orange">orange text</span>|
+    <span class="txt-color-blue">blue text</span>|
+    <span class="txt-color-pink">pink text</span>|
+    <span class="txt-color-purple">purple text</span>|
+    <span class="txt-color-error">error text</span>|
+    <span class="txt-color-info">info text</span>|
+    <span class="txt-color-red">red text</span>|
+    <span class="txt-color-white">white text</span>|
+```
