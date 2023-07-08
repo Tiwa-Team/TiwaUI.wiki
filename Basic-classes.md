@@ -165,6 +165,3 @@ While doing your projects, it may happen that you want to apply a hover feature 
         <span class="bg-color-hover-NameColor">NameColor text</span>
 
 > **Note:** The above is just an example and you can select and apply any color you want from the palette (example: `txt-color-hover -ColorName`) or use the different colors feature and choose light or dark and then the degree of that color (example: `txt-color-hover -ColorName-light-5`) apply what you want.
-
-# Text Style
-
