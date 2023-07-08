@@ -230,18 +230,42 @@ To apply opacity, you must also use the `o-Number` class:
 
 To apply Display, you must also use the `d-stateOf` class:
 
-         -   "n" : none
-         -   "b" : block
-         -   "g" : grid
-         -   "f" : flex
-         -   "i" : inline
-         -   "i-b" : inline-block
+- "n" : none
+- "b" : block
+- "g" : grid
+- "f" : flex
+- "i" : inline
+- "i-b" : inline-block
 
 ```
-<h1 class="txt-blue-light-6 d-n">Text</h1>
-<h1 class="txt-blue-light-6 d-b">Text</h1>
-<h1 class="txt-blue-light-6 d-g">Text</h1>
-<h1 class="txt-blue-light-6 d-f">Text</h1>
-<h1 class="txt-blue-light-6 d-i">Text</h1>
-<h1 class="txt-blue-light-6 d-i-b">Text</h1>
+         <h1 class="txt-blue-light-6 d-n">Text</h1>
+         <h1 class="txt-blue-light-6 d-b">Text</h1>
+         <h1 class="txt-blue-light-6 d-g">Text</h1>
+         <h1 class="txt-blue-light-6 d-f">Text</h1>
+         <h1 class="txt-blue-light-6 d-i">Text</h1>
+         <h1 class="txt-blue-light-6 d-i-b">Text</h1>
 ```
+
+#### Border
+
+To apply Border(border-width), you must also use the `b-w-Number` class:
+
+```
+         <h1 class="txt-blue-light-6 b-w-1">Text</h1>
+``` 
+
+And To apply Border Style(border-style), you must also use the `b-s-stateOf` class:
+
+"none" : none
+"solid" : solid
+"dashed" : dashed 
+"dotted" : dotted
+"double" : double
+"inset" : inset
+"ridge" : ridge
+
+```
+         <h1 class="txt-blue-light-6 b-w-2 b-w-double">Text</h1>
+<h1 class="txt-blue-light-6 b-w-2 b-w-double">Text</h1>
+<h1 class="txt-blue-light-6 b-w-2 b-w-double">Text</h1>
+``` 
