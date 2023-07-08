@@ -237,6 +237,11 @@ To apply Display, you must also use the `d-stateOf` class:
          -   "i" : inline
          -   "i-b" : inline-block
 
+```
 <h1 class="txt-blue-light-6 d-n">Text</h1>
-<h1 class="txt-blue-light-6 d-n">Text</h1>
-<h1 class="txt-blue-light-6 d-n">Text</h1>
+<h1 class="txt-blue-light-6 d-b">Text</h1>
+<h1 class="txt-blue-light-6 d-g">Text</h1>
+<h1 class="txt-blue-light-6 d-f">Text</h1>
+<h1 class="txt-blue-light-6 d-i">Text</h1>
+<h1 class="txt-blue-light-6 d-i-b">Text</h1>
+```
