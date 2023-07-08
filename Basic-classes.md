@@ -302,10 +302,11 @@ To apply Font Size, you must also use the `f-s-stateOf` class:
 - xl
 - xxl
 
-
+```
     <h1 class="txt-blue-light-6 b-s-dotted b-c-blue b-w-8">Font sizes</h1>
     <a href="#" class="txt-color-primary f-s-sm">this is a tag a with font size sm</a><br>
     <a href="#" class="txt-color-primary f-s-md">this is a tag a with font size md</a><br>
     <a href="#" class="txt-color-primary f-s-lg">this is a tag a with font size lg</a><br>
     <a href="#" class="txt-color-primary f-s-xl">this is a tag a with font size xl</a><br>
     <a href="#" class="txt-color-primary f-s-xxl">this is a tag a with font size xxl</a><br>
+```
