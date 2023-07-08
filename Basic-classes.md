@@ -265,7 +265,47 @@ And To apply Border Style(border-style), you must also use the `b-s-stateOf` cla
 "ridge" : ridge
 
 ```
-         <h1 class="txt-blue-light-6 b-w-2 b-w-double">Text</h1>
-<h1 class="txt-blue-light-6 b-w-2 b-w-double">Text</h1>
-<h1 class="txt-blue-light-6 b-w-2 b-w-double">Text</h1>
+         <h1 class="txt-blue-light-6 b-w-1 b-s-none">Text</h1>
+         <h1 class="txt-blue-light-6 b-w-2 b-s-solid">Text</h1>
+         <h1 class="txt-blue-light-6 b-w-3 b-s-dashed">Text</h1>
+         <h1 class="txt-blue-light-6 b-w-4 b-s-dotted">Text</h1>
+         <h1 class="txt-blue-light-6 b-w-5 b-s-double">Text</h1>
+         <h1 class="txt-blue-light-6 b-w-6 b-s-inset">Text</h1>
+         <h1 class="txt-blue-light-6 b-w-7 b-s-ridge">Text</h1>
+         <h1 class="txt-blue-light-6 b-w-8 b-s-double">Text</h1>
 ``` 
+for To apply Border radius(border-radius), you must also use the `b-r-stateOf` class:
+
+- default
+- none
+- xs 
+- sm
+- lg
+- full
+
+```
+         <h1 class="txt-blue-light-6 b-w-8 b-s-double b-r-default">Text</h1>
+         <h1 class="txt-blue-light-6 b-w-4 b-s-dotted b-r-none">Text</h1>
+         <h1 class="txt-blue-light-6 b-w-5 b-s-none b-r-xs">Text</h1>
+         <h1 class="txt-blue-light-6 b-w-6 b-s-inset b-r-sm">Text</h1>
+         <h1 class="txt-blue-light-6 b-w-7 b-s-ridge b-r-lg">Text</h1>
+         <h1 class="txt-blue-light-6 b-w-7 b-s-solid b-r-full">Text</h1>
+```
+
+#### Font Size
+
+To apply Font Size, you must also use the `f-s-stateOf` class:
+
+- sm
+- md
+- lg
+- xl
+- xxl
+
+
+    <h1 class="txt-blue-light-6 b-s-dotted b-c-blue b-w-8">Font sizes</h1>
+    <a href="#" class="txt-color-primary f-s-sm">this is a tag a with font size sm</a><br>
+    <a href="#" class="txt-color-primary f-s-md">this is a tag a with font size md</a><br>
+    <a href="#" class="txt-color-primary f-s-lg">this is a tag a with font size lg</a><br>
+    <a href="#" class="txt-color-primary f-s-xl">this is a tag a with font size xl</a><br>
+    <a href="#" class="txt-color-primary f-s-xxl">this is a tag a with font size xxl</a><br>
