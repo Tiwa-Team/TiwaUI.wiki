@@ -300,3 +300,28 @@ To specify the writing direction, use the following items: l means left, r means
 To create the hover feature, we use the ‍`table-h-ColorName` class.
 
 If you use `table-border-b-colorName` , it will no longer create a border for you completely (horizontally and vertically) and only create a border under the cells of the table (horizontally).
+
+
+# Navbar
+
+Let's go to the best and most used component, which is the navbar
+We tried so that you can implement your desired navbar using `navbar`, `bg-color-ColorName`, `item`, `navbar-i-bg-ColorName`, `searchbox`, and `logo` classes.
+
+for example:
+
+        <div class="navbar bg-color-ColorName">
+        <div class="logo">Tiwa</div>
+        <div class="searchbox">
+            <input type="text">
+            <button>search</button>
+        </div>
+        <div class="item navbar-i-bg-ColorName">
+            <p>Info</p>
+            <p>About</p>
+            <p>Blog</p>
+            <p>Call</p>
+        </div>
+       </div>
+
+
+Or, for example, change the text rank of the items by adding the `txt-color-ColorName` class.
