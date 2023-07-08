@@ -45,4 +45,13 @@ To apply margin to the left as well `m-l-Number` And for the right direction fro
 
 To apply opacity, you must also use the `o-Number` class:
 
-<h1 class="txt-blue-light-6 b-s-dotted b-c-blue b-w-8 o-20">Font sizes</h1>
+<h1 class="txt-blue-light-6 o-10">Text </h1>
+<h1 class="txt-blue-light-6 o-20">Text </h1>
+<h1 class="txt-blue-light-6 o-30">Text </h1>
+<h1 class="txt-blue-light-6 o-40">Text </h1>
+<h1 class="txt-blue-light-6 o-50">Text </h1>
+<h1 class="txt-blue-light-6 o-60">Text </h1>
+<h1 class="txt-blue-light-6 o-70">Text </h1>
+<h1 class="txt-blue-light-6 o-80">Text </h1>
+<h1 class="txt-blue-light-6 o-90">Text </h1>
+<h1 class="txt-blue-light-6 o-100"> Text</h1>
