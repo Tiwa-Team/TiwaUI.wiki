@@ -34,7 +34,7 @@ In this section, we introduce you to h colors in the framework.
 
 # Text
 
-#### Text Color
+#### Text Color :
 Now that you are familiar with the predefined colors of the framework, let's go to the subject of texts
 You definitely deal with texts a lot during your projects.
 For this reason, we have provided classes for you to give your texts the styles you want.
@@ -62,7 +62,7 @@ Examples:
     <span class="txt-color-red">red text</span>|
     <span class="txt-color-white">white text</span>|
 
-#### Light and dark surface of the text
+#### Light and dark surface of the text:
 But wait, that's not the whole story!!
 We have definitely thought that you need a variety of colors, so we divided each color into two categories, dark and light, and placed 10 modes of the same color in each category.
 
@@ -93,7 +93,7 @@ Example:
 > **Note:** In the nameColor section, write the name of the color you want (the selected color must be in the color palette that we introduced earlier).
 
 
-#### Background Color
+#### Background Color :
 
 Another class we provide you with is the bg-color-ColorName class, which changes the background color of your text.
 You can also use it for divs and...
@@ -118,3 +118,50 @@ for example:
     <span class="bg-color-white txt-color-dark">white text</span>|
 
 > **Note:** Be careful, after using the bg class, you must also determine the color of the text itself, because if you leave a dark background and the color of the text is also dark, you will face problems.
+
+#### Light and dark surface of the background color:
+
+We have included the variation in the color that we said in the Light and dark surface of the text for the background color as well, and you can change the color of each background depending on the degree you like from 1 to 10 or dark, just like the texts. Or adjust the light
+
+for example:
+
+    DARK:
+
+    <span class="bg-color-ColorName-dark-1">ColorName text</span>|
+    <span class="bg-color-ColorName-dark-2">ColorName text</span>|
+    <span class="bg-color-ColorName-dark-3">ColorName text</span>|
+    <span class="bg-color-ColorName-dark-4">ColorName text</span>|
+    <span class="bg-color-ColorName-dark-5">ColorName text</span>|
+    <span class="bg-color-ColorName-dark-6">ColorName text</span>|
+    <span class="bg-color-ColorName-dark-7">ColorName text</span>|
+    <span class="bg-color-ColorName-dark-8">ColorName text</span>|
+    
+    LIGHT:
+    
+    <span class="bg-color-ColorName-light-1">ColorName text</span>|
+    <span class="bg-color-ColorName-light-2">ColorName text</span>|
+    <span class="bg-color-ColorName-light-3">ColorName text</span>|
+    <span class="bg-color-ColorName-light-4">ColorName text</span>|
+    <span class="bg-color-ColorName-light-5">ColorName text</span>|
+    <span class="bg-color-ColorName-light-6">ColorName text</span>|
+    <span class="bg-color-ColorName-light-7">ColorName text</span>|
+    <span class="bg-color-ColorName-light-8">ColorName text</span>|
+    
+> **Note:** In the nameColor section, write the name of the color you want (the selected color must be in the color palette that we introduced earlier).
+
+#### Hover for background color and text color
+
+While doing your projects, it may happen that you want to apply a hover feature to a text or something, so you should use the following two classes:
+
+        <span class="txt-color-hover-NameColor-light-1">NameColor text</span>
+
+        <span class="txt-color-hover-NameColor-dark-1">NameColor text</span>
+
+
+        <span class="bg-color-hover-NameColor-light-1">NameColor text</span>
+    
+        <span class="bg-color-hover-NameColor-dark-1">NameColor text</span>
+
+        <span class="bg-color-hover-NameColor">NameColor text</span>
+
+> **Note:** The above is just an example and you can select and apply any color you want from the palette (example: `txt-color-hover -ColorName`) or use the different colors feature and choose light or dark and then the degree of that color (example: `txt-color-hover -ColorName-light-5`) apply what you want.
