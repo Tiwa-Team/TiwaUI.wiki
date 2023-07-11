@@ -302,7 +302,7 @@ To create the hover feature, we use the ‍`table-h-ColorName` class.
 If you use `table-border-b-colorName` , it will no longer create a border for you completely (horizontally and vertically) and only create a border under the cells of the table (horizontally).
 
 
-# Navbar
+#### Navbar
 
 Let's go to the best and most used component, which is the navbar
 We tried so that you can implement your desired navbar using `navbar`, `bg-color-ColorName`, `item`, `navbar-i-bg-ColorName`, `searchbox`, and `logo` classes.
@@ -325,3 +325,69 @@ for example:
 
 
 Or, for example, change the text rank of the items by adding the `txt-color-ColorName` class.
+
+#### Footer
+
+Now we come to the footer
+You can easily create several types of footers with a few simple classes, for example
+
+```
+‍‍‍<footer class="footer bg-color-info">
+    <div class="content">
+        <div class="left">
+            <div class="top">
+                <div class="logo">Tiwa</div>
+                <div class="text-logo">tiwa is a god</div>
+            </div>
+            <div class="info">
+                <div class="title">About Us</div>
+                <div class="caption">Lorem ipsum dolor, sit amet consectetur adipisicing elit.</div>
+            </div>
+            <div class="botton">
+                <div class="title">Connect Us</div>
+                <p><i class="fa fa-phone"></i> 09000000000</p>
+                <p><i class="fa fa-mail-bulk"></i> Tiwa.Team@Yahoo.com</p>
+            </div>
+        </div>
+        <div class="center">
+            <div class="item">
+                <div class="i-info">Lorem Ipsum</div>
+                <p>About Us</p>
+                <p>Blog</p>
+                <p>Test</p>
+            </div>
+            <div class="botton">
+                <i class="fa fa-book"></i>
+                <i class="fa fa-book-open"></i>
+                <i class="fa fa-book-reader"></i>
+            </div>
+        </div>
+        <div class="right">
+            <p class="r-info">Send Message</p>
+            <div class="form">
+                <form action="#">
+                    <input type="text" placeholder="Message...">
+                    <button class="bg-color-blue">Send</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="copy-right">
+        <p>
+            Tiwa is a god programming team
+        </p>
+    </div>
+</footer>
+```
+
+The whole of a footer was the same, for example, if you want, you can customize it, for example, the following footer:
+
+‍‍‍‍```
+<footer class="footer bg-color-pink-dark-4">
+    <div class="copy-right">
+        <p>
+            Tiwa is a god programming team
+        </p>
+    </div>
+</footer>
+```
